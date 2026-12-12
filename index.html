@@ -103,24 +103,54 @@ footer{margin-top:120px;padding-top:80px;border-top:1px solid var(--line);text-a
   .join-grid{grid-template-columns:1fr;gap:12px}
 }
 
-/* 思考の重要ポイント：深みのある赤を控えめに使用 */
-:root{--thinking-red:#a33b32;--thinking-red-soft:#f4e7e3}
-strong,b,.key-point,.important-word{color:var(--thinking-red);font-weight:600}
-mark{background:linear-gradient(transparent 58%,rgba(163,59,50,.18) 58%);color:var(--thinking-red);padding:0 .12em}
+/* Slow Thinking Academy visual system: calm cream, forest green, terracotta */
+:root{
+  --bg:#F4EFE5;
+  --ink:#252A26;
+  --ink-soft:#50564F;
+  --ink-mute:#77796F;
+  --line:#D9D0C1;
+  --accent:#293B37;
+  --accent-soft:#718078;
+  --quote:#EAE3D7;
+  --card:#F8F5EE;
+  --thinking-red:#A65D43;
+  --thinking-red-soft:#F1E4DC;
+}
+strong,b{color:var(--accent);font-weight:600}
+.key-point,.important-word{color:var(--thinking-red);font-weight:600}
+mark{background:linear-gradient(transparent 58%,rgba(166,93,67,.20) 58%);color:var(--thinking-red);padding:0 .12em}
 .quote-block,.question{border-left-color:var(--thinking-red)}
 .latest-label{color:var(--thinking-red)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--thinking-red);outline-offset:3px}
-
-/* Open community participation */
-.community-join{margin:32px 0;padding:28px 30px;background:#f4e7e3;border:1px solid #dfc1bb;text-align:center}
+.site-header{background:rgba(244,239,229,.94);backdrop-filter:blur(10px);position:sticky;top:0;z-index:20}
+.site-header .site-title{font-weight:600;letter-spacing:.08em}
+.group-card{background:var(--card)}
+.latest-card{border-radius:3px}
+.latest-card:hover,.group-card:hover,.cycle-step:hover{box-shadow:0 8px 24px rgba(41,59,55,.06)}
+.hero{padding-top:54px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 12px}
+.hero-button{display:inline-block;padding:12px 20px;background:var(--accent);color:#fff!important;border:1px solid var(--accent);text-decoration:none;font-family:"Helvetica Neue","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;letter-spacing:.12em;transition:background .2s,border-color .2s}
+.hero-button:hover{background:#40564F;border-color:#40564F}
+.hero-button.secondary{background:transparent;color:var(--accent)!important}
+.hero-button.secondary:hover{background:var(--quote)}
+.latest-list .latest-card:nth-child(n+6){display:none}
+.latest-list::after{content:"最新の5記事を表示しています。過去の記事はグループ一覧から読めます。";display:block;padding:8px 2px;color:var(--ink-mute);font-size:12px;line-height:1.8}
+.community-join{margin:32px 0;padding:28px 30px;background:var(--quote);border:1px solid var(--line);text-align:center}
 .community-join p{margin:0 0 16px;color:var(--ink-soft);font-size:15px}
-.community-join .community-button,.community-button{display:inline-block;padding:13px 22px;background:var(--thinking-red);color:#fff!important;text-decoration:none!important;border:1px solid var(--thinking-red);font-family:"Helvetica Neue","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;letter-spacing:.12em;transition:opacity .2s}
+.community-join .community-button,.community-button{display:inline-block;padding:13px 22px;background:var(--accent);color:#fff!important;text-decoration:none!important;border:1px solid var(--accent);font-family:"Helvetica Neue","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;letter-spacing:.12em;transition:opacity .2s}
 .community-join .community-button:hover,.community-button:hover{opacity:.86}
 .community-open-note{font-size:12px;color:var(--ink-mute);margin-top:12px}
-
 .community-group-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .community-group-links .community-button{margin:4px}
-@media(max-width:640px){.community-group-links{flex-direction:column}.community-group-links .community-button{display:block}}
+@media(max-width:640px){
+  .community-group-links{flex-direction:column}
+  .community-group-links .community-button{display:block}
+  .hero{padding-top:32px}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-button{text-align:center}
+  .site-header{position:relative}
+}
 </style>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -162,6 +192,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>完成した答えを教える場ではなく、<strong>問いを持ち寄り、ゆっくり考え、対話し、軌跡を残す</strong>─そういう文化を、少しずつ育てていく構想。</p>
 
     <p>それが、<strong>Slow Thinking Academy</strong> です。</p>
+
+    <div class="hero-actions" aria-label="サイトの主な入口">
+      <a class="hero-button" href="#latest">最新の考察を読む ↓</a>
+      <a class="hero-button secondary" href="#group-index">4つのテーマを見る ↓</a>
+      <a class="hero-button secondary" href="community.html">コミュニティに参加する →</a>
+    </div>
   </section>
 
   <section>
@@ -625,7 +661,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <section id="group-index">
-    <div class="chapter-num">05 — 思考の軌跡</div>
+    <div class="chapter-num">06 — 思考の軌跡</div>
     <h2>LinkedIn に書き残してきた言葉たち</h2>
 
     <p>構想を言葉にした後、思考の言葉たちは少しずつ対話の外へと出ていきました。<br>
@@ -678,7 +714,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <section>
-    <div class="chapter-num">06 — 育まれる七つの力</div>
+    <div class="chapter-num">07 — 育まれる七つの力</div>
     <h2>このAcademyで育つ、七つの力</h2>
 
     <p>Slow Thinking Academy は、<strong>何かを学ぶ場所ではなく、どう学ぶ人間になるかを学ぶ場所</strong> です。</p>
@@ -702,7 +738,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <section>
-    <div class="chapter-num">07 — 設計思想</div>
+    <div class="chapter-num">08 — 設計思想</div>
     <h2>未完成であることは、<br>このAcademyの弱点ではなく設計思想である</h2>
 
     <p>Slow Thinking Academy は、まだ完成していません。<br>
@@ -728,7 +764,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <section id="community">
-    <div class="chapter-num">08 — COMMUNITY SPACE</div>
+    <div class="chapter-num">09 — COMMUNITY SPACE</div>
     <h2>一人の問いから、みんなの思考へ</h2>
     <p>Slow Thinking Academy は、記事を読むだけの場所ではありません。問いを持ち寄り、異なる視点に触れ、対話から生まれた考察を一緒に育てていく場所を目指します。</p>
     <div class="quote-block">
@@ -760,7 +796,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <section id="join">
-    <div class="chapter-num">09 — JOIN</div>
+    <div class="chapter-num">10 — JOIN</div>
     <h2>あなたも、一つの問いから始めてみませんか</h2>
 
     <p>ここまでの話を聞いて、何か一つでも<strong>「なるほど」</strong>と思った点があるなら─<br>
