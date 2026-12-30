@@ -8,8 +8,8 @@
 <meta property="og:title" content="Slow Thinking Academy｜世界の見方を、ひとつ増やす。">
 <meta property="og:description" content="一人の問いから、みんなの思考へ。知的好奇心を軸に、問い・考察・対話を蓄積する場所。">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://oreo5oreo5.github.io/">
-<link rel="canonical" href="https://oreo5oreo5.github.io/">
+<meta property="og:url" content="https://oreo5oreo5.github.io/slow-thinking-academy/">
+<link rel="canonical" href="https://oreo5oreo5.github.io/slow-thinking-academy/">
 <style>
 :root{--bg:#f7f5f0;--ink:#1f1d18;--ink-soft:#4a463d;--ink-mute:#8a8478;--line:#d9d3c4;--accent:#6b5d3f;--accent-soft:#a89473;--quote:#efe9dc;--card:#fbf9f3}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -122,6 +122,26 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--thinking-red);outli
 .community-group-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .community-group-links .community-button{margin:4px}
 @media(max-width:640px){.community-group-links{flex-direction:column}.community-group-links .community-button{display:block}}
+
+/* Visitor-first thinking journey */
+.reader-start{margin:12px 0 20px;padding:30px 30px 28px;background:#fbf9f3;border:1px solid var(--line);border-top:3px solid var(--thinking-red)}
+.reader-kicker{font:11px "Helvetica Neue",sans-serif;letter-spacing:.22em;color:var(--thinking-red);margin-bottom:12px}
+.reader-start h2{font-size:25px;margin:0 0 14px;line-height:1.6}
+.reader-start .reader-lead{font-size:16px;color:var(--ink-soft);margin-bottom:24px}
+.reader-example{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+.reader-example>div{padding:18px 20px;background:var(--quote);border:1px solid var(--line)}
+.reader-example small{display:block;font:11px "Helvetica Neue",sans-serif;letter-spacing:.16em;color:var(--accent);margin-bottom:8px}
+.reader-example p{font-size:14px;line-height:1.85;margin:0}
+.reader-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:24px 0}
+.reader-step{padding:15px 12px;border:1px solid var(--line);background:#fff;text-align:center}
+.reader-step b{display:block;font:11px "Helvetica Neue",sans-serif;letter-spacing:.12em;color:var(--thinking-red);margin-bottom:5px}
+.reader-step span{font-size:14px;color:var(--ink)}
+.reader-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.reader-actions a{display:inline-block;padding:12px 18px;text-decoration:none;font-size:13px;border:1px solid var(--accent);color:var(--accent)}
+.reader-actions a.primary{background:var(--thinking-red);border-color:var(--thinking-red);color:#fff}
+.reader-note{font-size:12px;color:var(--ink-mute);margin:16px 0 0}
+@media(max-width:640px){.reader-start{padding:24px 18px}.reader-start h2{font-size:21px}.reader-example{grid-template-columns:1fr}.reader-steps{grid-template-columns:1fr 1fr}.reader-actions{flex-direction:column}.reader-actions a{text-align:center}}
+
 </style>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -133,7 +153,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2703151560488312" crossorigin="anonymous"></script>
 <!-- End Google AdSense -->
-<meta name="build-revision" content="2026-12-13-entry-069-refresh">
+<meta name="build-revision" content="2026-12-30-visitor-thinking-journey">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -164,6 +184,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>完成した答えを教える場ではなく、<strong>問いを持ち寄り、ゆっくり考え、対話し、軌跡を残す</strong>─そういう文化を、少しずつ育てていく構想。</p>
 
     <p>それが、<strong>Slow Thinking Academy</strong> です。</p>
+  </section>
+
+  <section class="reader-start" id="first-step" aria-labelledby="reader-start-title">
+    <div class="reader-kicker">START HERE / THINK A LITTLE DIFFERENTLY</div>
+    <h2 id="reader-start-title">ここを訪れたあなたに、<br>新しい「見方」を一つ。</h2>
+    <p class="reader-lead">Slow Thinking Academyは、知識を増やすだけの場所ではありません。身近なニュースや社会の出来事を入口に、背景にある構造を考え、今までとは違う視点を持ち帰る場所です。</p>
+
+    <div class="reader-example" aria-label="視点が変わる例">
+      <div>
+        <small>NEWS / 出来事を見る</small>
+        <p>信用金庫の利用者が、ゆうちょ銀行のATMを無料で使えるようになる。</p>
+      </div>
+      <div>
+        <small>THINKING / 構造を見る</small>
+        <p>利用者の利便性が高まる一方、金融機関同士の預金獲得競争は続く。協力と競争は同時に成立する。</p>
+      </div>
+    </div>
+
+    <p>同じニュースでも、見る角度が変わると、見えてくる社会の姿も変わります。</p>
+    <div class="reader-steps" aria-label="このサイトでの思考の進め方">
+      <div class="reader-step"><b>01 / READ</b><span>知る</span></div>
+      <div class="reader-step"><b>02 / QUESTION</b><span>問いを持つ</span></div>
+      <div class="reader-step"><b>03 / CONNECT</b><span>自分に結びつける</span></div>
+      <div class="reader-step"><b>04 / TAKE AWAY</b><span>新しい視点を持ち帰る</span></div>
+    </div>
+    <p class="reader-lead">読んだ後に、すぐ行動を変える必要はありません。「そういう見方もあるのか」と気づくこと。それが、変化の始まりです。</p>
+    <div class="reader-actions">
+      <a class="primary" href="articles/club-entry-071.html">最新の考察から、新しい視点を試す →</a>
+      <a href="community.html">今週の問いで、自分の考えを整理する →</a>
+    </div>
+    <p class="reader-note">読むだけでも歓迎します。専門知識や、正しい答えを用意する必要はありません。</p>
   </section>
 
   <section>
@@ -343,7 +394,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <section id="group-index">
-    <div class="chapter-num">05 — 思考の軌跡</div>
+    <div class="chapter-num">06 — 思考の軌跡</div>
     <h2>LinkedIn に書き残してきた言葉たち</h2>
 
     <p>構想を言葉にした後、思考の言葉たちは少しずつ対話の外へと出ていきました。<br>
